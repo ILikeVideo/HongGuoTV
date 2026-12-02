@@ -1,13 +1,14 @@
 # 红果TV｜免费电视短剧，支持账号同步与彩色弹幕
 
 <!-- hongguo-platform-navigation:start -->
-| 选择终端 | 操作系统与安装方式 |
+| 选择终端 | 浏览器／操作系统与安装方式 |
 |---|---|
-| [红果WEB](https://github.com/ILikeVideo/HongGuoWeb) | [Windows](https://ilikevideo.github.io/HongGuoWeb/#windows) · [macOS](https://ilikevideo.github.io/HongGuoWeb/#macos) · [Ubuntu / Linux](https://ilikevideo.github.io/HongGuoWeb/#ubuntu) · [Chrome / Edge](https://ilikevideo.github.io/HongGuoWeb/#browsers) |
+| [红果WEB](https://github.com/ILikeVideo/HongGuoWeb) | [Chrome](https://ilikevideo.github.io/HongGuoWeb/#chrome) · [Edge](https://ilikevideo.github.io/HongGuoWeb/#edge) · [360 浏览器](https://ilikevideo.github.io/HongGuoWeb/#browser-360) · [QQ 浏览器](https://ilikevideo.github.io/HongGuoWeb/#qq) · [UC 电脑版](https://ilikevideo.github.io/HongGuoWeb/#uc) · [星愿浏览器](https://ilikevideo.github.io/HongGuoWeb/#twinkstar) |
 | [红果PC](https://github.com/ILikeVideo/HongGuoPC) | [Windows](https://ilikevideo.github.io/HongGuoPC/#windows) · [macOS · Apple 芯片](https://ilikevideo.github.io/HongGuoPC/#macos) · [macOS · Intel](https://ilikevideo.github.io/HongGuoPC/#macos) · [Ubuntu](https://ilikevideo.github.io/HongGuoPC/#ubuntu) |
-| [红果移动版](https://github.com/ILikeVideo/HongGuoMobile) | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) · [鸿蒙](https://ilikevideo.github.io/HongGuoMobile/#harmony) |
-| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) · [Apple TV · 投屏](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#apple-tv) |
+| [红果移动版](https://github.com/ILikeVideo/HongGuoMobile) | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) |
+| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) |
 <!-- hongguo-platform-navigation:end -->
+
 
 
 
@@ -239,7 +240,7 @@ Android 8.0+ · 当前版本 **1.0.31** · 可选账号同步 · 真人剧 / 漫
 
 **中国移动魔百和 / 咪咕、中国电信天翼高清、中国联通 IPTV 等：** 仅在当前固件已开放 Android APK 安装、系统版本达标时采用上述步骤。运营商定制盒子可能限制安装；没有入口时先问运营商，不提供刷机、工厂模式或绕过限制教程。
 
-Apple TV（tvOS）、Roku、Vega OS 等非 Android 设备不能直接装本 APK。安装失败先看 [排查表](INSTALL.md#troubleshooting)，不要反复下载不匹配系统的安装包。
+Roku、Vega OS 等非 Android 设备不能直接装本 APK。安装失败先看 [排查表](INSTALL.md#troubleshooting)，不要反复下载不匹配系统的安装包。
 
 盒子教程资料补充核对日期：**2026-10-22**。上述为安装方法与兼容条件，尚未完成逐品牌实机验收。安装后应用内更新方式见 [设置 → 版本与更新](INSTALL.md#updates)。
 
