@@ -12,6 +12,15 @@
 
 选择设备实际使用的系统。Android APK、三星 WGT 和 LG IPK 是不同安装包，不能互换。
 
+| 系统 | 本批测试包 | 安装方式 |
+|---|---|---|
+| Android TV | [2.0.1 APK](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/hongguo-tv-2.0.1-android.apk) | 通过系统安装器安装，可覆盖同包名同签名旧版 |
+| 三星 Tizen | [2.0.1 未签名 WGT](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/hongguo-tv-2.0.1-tizen-unsigned.wgt) | 使用目标设备证书重新签名后开发者安装 |
+| LG webOS | [2.0.1 IPK](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/hongguo-tv-2.0.1-webos.ipk) | 通过 Developer Mode 与 webOS 工具安装 |
+| Apple TV | [屏幕镜像教程](#apple-tv) | iPhone、iPad 或 Mac 系统镜像，不提供 tvOS 安装包 |
+
+[本批校验文件](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/SHA256SUMS) · [当前正式版](https://tv-admin.curatedlifefinds.com/download/latest.apk)
+
 <a id="android-tv"></a>
 ## Android TV / Google TV / Android 电视盒子
 
