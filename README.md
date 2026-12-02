@@ -1,5 +1,15 @@
 # 红果TV｜免费电视短剧，支持账号同步与彩色弹幕
 
+<!-- hongguo-platform-navigation:start -->
+| 选择终端 | 操作系统与安装方式 |
+|---|---|
+| [红果WEB](https://github.com/ILikeVideo/HongGuoWeb) | [Windows](https://ilikevideo.github.io/HongGuoWeb/#windows) · [macOS](https://ilikevideo.github.io/HongGuoWeb/#macos) · [Ubuntu / Linux](https://ilikevideo.github.io/HongGuoWeb/#ubuntu) · [Chrome / Edge](https://ilikevideo.github.io/HongGuoWeb/#browsers) |
+| [红果PC](https://github.com/ILikeVideo/HongGuoPC) | [Windows](https://ilikevideo.github.io/HongGuoPC/#windows) · [macOS · Apple 芯片](https://ilikevideo.github.io/HongGuoPC/#macos) · [macOS · Intel](https://ilikevideo.github.io/HongGuoPC/#macos) · [Ubuntu](https://ilikevideo.github.io/HongGuoPC/#ubuntu) |
+| [红果移动版](https://github.com/ILikeVideo/HongGuoMobile) | [Android](https://ilikevideo.github.io/HongGuoMobile/#android) · [iPhone](https://ilikevideo.github.io/HongGuoMobile/#ios) · [iPad](https://ilikevideo.github.io/HongGuoMobile/#ipados) · [鸿蒙](https://ilikevideo.github.io/HongGuoMobile/#harmony) |
+| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | [Android TV](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#android-tv) · [三星 Tizen](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#samsung) · [LG webOS](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#lg) · [Apple TV · 投屏](https://github.com/ILikeVideo/HongGuoTV/blob/master/PLATFORMS.md#apple-tv) |
+<!-- hongguo-platform-navigation:end -->
+
+
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
 
 **[项目介绍 · 功能与界面预览](https://hongguotv.curatedlifefinds.com/)**
