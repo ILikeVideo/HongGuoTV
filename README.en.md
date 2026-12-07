@@ -20,7 +20,7 @@ Android 8.0+ · Current version **1.0.31** · Package: `com.hongguo.tv` · Three
 
 | Release channel | Community |
 |---|---|
-| <img src="screenshots/tg-publish.png" width="220" alt="Hongguo TV Telegram release channel QR code"> | <img src="screenshots/tg-community.png" width="220" alt="Hongguo TV Telegram community QR code"> |
+| <img src="screenshots/tg-publish.png" width="220" alt="红果全家桶频道二维码"> | <img src="screenshots/tg-community.png" width="220" alt="红果全家桶交流群二维码"> |
 
 Select a title in your library and press Menu to choose “Show details.” During playback, open “More” to view the show description.
 

@@ -20,7 +20,7 @@ Android 8.0+ · 目前版本 **1.0.31** · 選用帳號同步 · 真人劇 / 漫
 
 | 發布頻道 | 交流群 |
 |---|---|
-| <img src="screenshots/tg-publish.png" width="220" alt="紅果TV Telegram 發布頻道 QR 碼"> | <img src="screenshots/tg-community.png" width="220" alt="紅果TV Telegram 交流群 QR 碼"> |
+| <img src="screenshots/tg-publish.png" width="220" alt="红果全家桶频道二维码"> | <img src="screenshots/tg-community.png" width="220" alt="红果全家桶交流群二维码"> |
 
 在片單中選取作品後按選單鍵，選擇「檢視劇集詳情」；播放時也能透過「更多」查看作品介紹。
 
