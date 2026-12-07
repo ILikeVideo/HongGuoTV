@@ -16,11 +16,11 @@
 
 Android 8.0+ · 当前版本 **1.0.31** · 可选账号同步 · 真人剧 / 漫剧 · 三语界面
 
-**Telegram：** [发布频道 · 版本动态](https://t.me/HongGuoTVPublish) · [交流群 · 使用反馈](https://t.me/HongGuoTVJiaoLiu)
+**Telegram：** [红果全家桶频道](https://t.me/HongGuoTVPublish) · [红果全家桶交流群](https://t.me/HongGuoTVJiaoLiu)
 
-| 发布频道 | 交流群 |
+| 红果全家桶频道 | 红果全家桶交流群 |
 |---|---|
-| <img src="screenshots/tg-publish.png" width="220" alt="红果TV Telegram 发布频道二维码"> | <img src="screenshots/tg-community.png" width="220" alt="红果TV Telegram 交流群二维码"> |
+| <img src="screenshots/tg-publish.png" width="220" alt="红果全家桶频道二维码"> | <img src="screenshots/tg-community.png" width="220" alt="红果全家桶交流群二维码"> |
 
 在片单中选中作品后按菜单键，选择“查看剧集详情”；播放时也可通过“更多”查看作品介绍。
 

@@ -16,7 +16,7 @@ Hongguo TV is a free client for Android TVs, TV boxes and compatible streaming d
 
 Android 8.0+ · Current version **1.0.31** · Package: `com.hongguo.tv` · Three interface languages
 
-**Telegram:** [Release channel](https://t.me/HongGuoTVPublish) · [Community and feedback](https://t.me/HongGuoTVJiaoLiu)
+**Telegram:** [红果全家桶频道](https://t.me/HongGuoTVPublish) · [红果全家桶交流群](https://t.me/HongGuoTVJiaoLiu)
 
 | Release channel | Community |
 |---|---|

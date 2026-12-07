@@ -16,7 +16,7 @@
 
 Android 8.0+ · 目前版本 **1.0.31** · 選用帳號同步 · 真人劇 / 漫劇 · 三語介面
 
-**Telegram：** [發布頻道 · 版本動態](https://t.me/HongGuoTVPublish) · [交流群 · 使用回饋](https://t.me/HongGuoTVJiaoLiu)
+**Telegram：** [红果全家桶频道](https://t.me/HongGuoTVPublish) · [红果全家桶交流群](https://t.me/HongGuoTVJiaoLiu)
 
 | 發布頻道 | 交流群 |
 |---|---|
