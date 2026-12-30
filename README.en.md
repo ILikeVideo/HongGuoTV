@@ -18,7 +18,7 @@ The menu shows the resolution currently playing. Your quality preference sets a 
 | Playback controls and comments | Playback preferences |
 | ![Playback controls and comments](screenshots/v2.0.118/playback.webp) | ![Playback preferences](screenshots/v2.0.118/settings.webp) |
 
-[Full gallery](SCREENSHOTS.md) · Android TV 2.0.118, shown in Chinese. A selected series illustrates recommendations. Only some settings are shown. The app includes ads and offers an optional ad-free service.
+[Full gallery](SCREENSHOTS.md) · Android TV 2.0.118, shown in Chinese. A selected series illustrates recommendations. Only some settings are shown.
 
 This is an unofficial client. Only access content you are authorized to watch. [Disclaimer](DISCLAIMER.md)
 
