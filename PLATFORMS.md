@@ -12,13 +12,13 @@
 
 选择设备实际使用的系统。Android APK、三星 WGT 和 LG IPK 是不同安装包，不能互换。
 
-| 系统 | 本批测试包 | 安装方式 |
+| 系统 | 当前下载 | 安装方式 |
 |---|---|---|
-| Android TV | [2.0.1 APK](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/hongguo-tv-2.0.1-android.apk) | 通过系统安装器安装，可覆盖同包名同签名旧版 |
-| 三星 Tizen | [2.0.1 未签名 WGT](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/hongguo-tv-2.0.1-tizen-unsigned.wgt) | 使用目标设备证书重新签名后开发者安装 |
-| LG webOS | [2.0.1 IPK](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/hongguo-tv-2.0.1-webos.ipk) | 通过 Developer Mode 与 webOS 工具安装 |
+| Android TV | [2.0.118 正式版 APK](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.118/hongguotv-2.0.118-release.apk) | 通过系统安装器安装，可覆盖同包名同签名旧版 |
+| 三星 Tizen | [2.0.119 未签名 WGT](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.119-tv-beta/hongguo-tv-2.0.119-tizen-unsigned.wgt) | 使用目标设备证书重新签名后开发者安装 |
+| LG webOS | [2.0.119 IPK](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.119-tv-beta/hongguo-tv-2.0.119-webos.ipk) | 通过 Developer Mode 与 webOS 工具安装 |
 
-[本批校验文件](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.1-beta/SHA256SUMS) · [当前正式版](https://tv-admin.curatedlifefinds.com/download/latest.apk)
+[三星和 LG 校验文件](https://github.com/ILikeVideo/HongGuoTV/releases/download/v2.0.119-tv-beta/SHA256SUMS) · [当前正式版](https://tv-admin.curatedlifefinds.com/download/latest.apk)
 
 <a id="android-tv"></a>
 ## Android TV / Google TV / Android 电视盒子
@@ -35,7 +35,7 @@
 <a id="samsung"></a>
 ## 三星电视 · Tizen
 
-**[Tizen 开发者测试包](https://github.com/ILikeVideo/HongGuoTV/releases/tag/v2.0.1-beta)**
+**[Tizen 开发者测试包](https://github.com/ILikeVideo/HongGuoTV/releases/tag/v2.0.119-tv-beta)**
 
 适用于支持 Web 应用开发安装的三星 Tizen 电视。该方式需要电脑、电视开发者模式和匹配目标设备的证书；不通过电视 U 盘安装 APK。
 
@@ -52,7 +52,7 @@
 <a id="lg"></a>
 ## LG 电视 · webOS
 
-**[webOS 开发者测试包](https://github.com/ILikeVideo/HongGuoTV/releases/tag/v2.0.1-beta)**
+**[webOS 开发者测试包](https://github.com/ILikeVideo/HongGuoTV/releases/tag/v2.0.119-tv-beta)**
 
 1. 在 LG 电视安装并打开 Developer Mode 应用，使用自己的开发者账号启用开发模式。
 2. 电视和电脑连接同一网络；在电脑安装 LG 官方 webOS CLI。
