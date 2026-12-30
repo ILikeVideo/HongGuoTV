@@ -2,6 +2,19 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
 
+<a id="其他设备"></a>
+
+<!-- hongguo-platform-navigation:start -->
+
+| 选择终端 | 使用方式 | 按系统或浏览器查看安装指南 |
+| :--- | :--- | :--- |
+| **[红果TV](https://github.com/ILikeVideo/HongGuoTV)** | 电视与盒子 | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
+| **[红果PC](https://github.com/ILikeVideo/HongGuoPC)** | 桌面安装版 | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
+| **[红果Mobile](https://github.com/ILikeVideo/HongGuoMobile)** | 手机与平板 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) · [网页](https://hongguo-mobile-client.pages.dev/app/) |
+| **[红果Web](https://github.com/ILikeVideo/HongGuoWeb)** | 网页与插件 | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ](https://hongguoweb.curatedlifefinds.com/#qq) · [UC](https://hongguoweb.curatedlifefinds.com/#uc) · [星愿](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [夸克](https://hongguoweb.curatedlifefinds.com/#quark) |
+
+<!-- hongguo-platform-navigation:end -->
+
 **Android 8.0 及以上**　[下载正式版](https://github.com/ILikeVideo/HongGuoTV/releases/latest) · [安装教程](INSTALL.md) · [官网介绍](https://hongguotv.curatedlifefinds.com/) · [反馈问题](https://github.com/ILikeVideo/HongGuoTV/issues)
 
 ![推荐页 · 宽屏漫剧](screenshots/v2.0.118/recommend.webp)
@@ -24,17 +37,6 @@
 [查看全部大图](SCREENSHOTS.md) · 推荐页以指定剧集演示，设置页仅展示部分选项。
 
 红果TV 为非官方客户端，请在授权范围内使用。 [免责声明](DISCLAIMER.md)
-
-## 其他设备
-
-<!-- hongguo-platform-navigation:start -->
-| 选择终端 | 描述 | 浏览器／操作系统与安装方式 |
-|---|---|---|
-| [红果Web](https://github.com/ILikeVideo/HongGuoWeb) | 网页版与网页插件，在浏览器中直接观看 | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360 浏览器](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ 浏览器](https://hongguoweb.curatedlifefinds.com/#qq) · [UC 电脑版](https://hongguoweb.curatedlifefinds.com/#uc) · [星愿浏览器](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [夸克电脑版](https://hongguoweb.curatedlifefinds.com/#quark) |
-| [红果PC](https://github.com/ILikeVideo/HongGuoPC) | 电脑安装版，支持 Windows、macOS、Ubuntu | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS · Apple 芯片](https://hongguopc.curatedlifefinds.com/#macos) · [macOS · Intel](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
-| [红果Mobile](https://github.com/ILikeVideo/HongGuoMobile) | 手机和平板，支持 Android 安装、iOS 主屏幕和浏览器直接观看 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) · [网页版](https://hongguo-mobile-client.pages.dev/app/) |
-| [红果TV](https://github.com/ILikeVideo/HongGuoTV) | 电视及电视盒子，支持 Android TV、三星 Tizen、LG webOS | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
-<!-- hongguo-platform-navigation:end -->
 
 [三星与 LG 安装说明](PLATFORMS.md) · [无线安装](WIRELESS-INSTALL.md) · [红果全家桶频道](https://t.me/HongGuoTVPublish) · [交流群](https://t.me/HongGuoTVJiaoLiu)
 

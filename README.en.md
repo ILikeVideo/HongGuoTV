@@ -2,6 +2,17 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
 
+<!-- hongguo-platform-navigation:start -->
+
+| Device | How to watch | Installation guides |
+| :--- | :--- | :--- |
+| **[HongGuoTV](https://github.com/ILikeVideo/HongGuoTV)** | TV & box | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [Samsung Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
+| **[HongGuoPC](https://github.com/ILikeVideo/HongGuoPC)** | Desktop app | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
+| **[HongGuoMobile](https://github.com/ILikeVideo/HongGuoMobile)** | Phone & tablet | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) · [Web](https://hongguo-mobile-client.pages.dev/app/) |
+| **[HongGuoWeb](https://github.com/ILikeVideo/HongGuoWeb)** | Web & extension | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ](https://hongguoweb.curatedlifefinds.com/#qq) · [UC](https://hongguoweb.curatedlifefinds.com/#uc) · [Twinkstar](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [Quark](https://hongguoweb.curatedlifefinds.com/#quark) |
+
+<!-- hongguo-platform-navigation:end -->
+
 Android 8.0+ · [Latest release](https://github.com/ILikeVideo/HongGuoTV/releases/latest) · [Installation](INSTALL.md) · [Website](https://hongguotv.curatedlifefinds.com/)
 
 ![Wide-screen recommendations](screenshots/v2.0.118/recommend.webp)

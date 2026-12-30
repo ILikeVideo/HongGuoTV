@@ -2,6 +2,17 @@
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
 
+<!-- hongguo-platform-navigation:start -->
+
+| 選擇裝置 | 使用方式 | 依系統或瀏覽器查看安裝指南 |
+| :--- | :--- | :--- |
+| **[紅果TV](https://github.com/ILikeVideo/HongGuoTV)** | 電視與盒子 | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
+| **[紅果PC](https://github.com/ILikeVideo/HongGuoPC)** | 電腦安裝版 | [Windows](https://hongguopc.curatedlifefinds.com/#windows) · [macOS](https://hongguopc.curatedlifefinds.com/#macos) · [Ubuntu](https://hongguopc.curatedlifefinds.com/#ubuntu) |
+| **[紅果Mobile](https://github.com/ILikeVideo/HongGuoMobile)** | 手機與平板 | [Android](https://hongguomobile.curatedlifefinds.com/#android) · [iPhone](https://hongguomobile.curatedlifefinds.com/#ios) · [iPad](https://hongguomobile.curatedlifefinds.com/#ipados) · [網頁](https://hongguo-mobile-client.pages.dev/app/) |
+| **[紅果Web](https://github.com/ILikeVideo/HongGuoWeb)** | 網頁與擴充功能 | [Chrome](https://hongguoweb.curatedlifefinds.com/#chrome) · [Edge](https://hongguoweb.curatedlifefinds.com/#edge) · [360](https://hongguoweb.curatedlifefinds.com/#browser-360) · [QQ](https://hongguoweb.curatedlifefinds.com/#qq) · [UC](https://hongguoweb.curatedlifefinds.com/#uc) · [星願](https://hongguoweb.curatedlifefinds.com/#twinkstar) · [夸克](https://hongguoweb.curatedlifefinds.com/#quark) |
+
+<!-- hongguo-platform-navigation:end -->
+
 Android 8.0+ · [下載正式版](https://github.com/ILikeVideo/HongGuoTV/releases/latest) · [安裝指南](INSTALL.md) · [官網](https://hongguotv.curatedlifefinds.com/)
 
 ![推薦頁 · 寬螢幕漫劇](screenshots/v2.0.118/recommend.webp)
