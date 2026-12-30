@@ -1,80 +1,26 @@
-# Hongguo TV | Free Android TV Dramas, Account Sync and Colorful On-screen Comments
+# Hongguo TV · Short dramas on the big screen
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
 
-**[Project website · Features and screenshots](https://hongguotv.curatedlifefinds.com/)**
+Android 8.0+ · [Latest release](https://github.com/ILikeVideo/HongGuoTV/releases/latest) · [Installation](INSTALL.md) · [Website](https://hongguotv.curatedlifefinds.com/)
 
-**[Complete web installation guide: TVs, boxes, projectors and file transfer methods](https://hongguotv.curatedlifefinds.com/install/)**
+![Wide-screen recommendations](screenshots/v2.0.118/recommend.webp)
 
-<img src="screenshots/hongguo-logo.png" width="220" height="64" alt="Hongguo TV logo">
+## From a preview to the right season
 
-**Short dramas and comics on your TV. Choose guest viewing or account sync, like and save shows, and watch with colorful on-screen comments.**
+Press Up or Down to browse recommendations and OK to watch the full episode. To enter a long title, scan the search code with a phone on the same local network. Pick the season and episode group on the TV. Sign in to see your followed shows.
 
-Hongguo TV is a free client for Android TVs, TV boxes and compatible streaming devices. Explore recommendations, rankings, live-action dramas and comics, or search for a title. Guests can watch, like and save shows. Records are saved locally and synced automatically when signed in to a Hongguo account and online. Browse comments and enjoy colorful on-screen messages with round avatars. Episode groups, playback speed and resume controls work with a remote.
+The menu shows the resolution currently playing. Your quality preference sets a ceiling. Available resolutions depend on the source and your device. Playback speed, on-screen comments and text size are adjustable.
 
-**[Download the APK](https://tv-admin.curatedlifefinds.com/download/latest.apk)** · [GitHub Releases mirror](https://github.com/ILikeVideo/HongGuoTV/releases/latest) · [Report a problem](https://github.com/ILikeVideo/HongGuoTV/issues)
-
-Android 8.0+ · Current version **1.0.31** · Package: `com.hongguo.tv` · Three interface languages
-
-**Telegram:** [Release channel](https://t.me/HongGuoTVPublish) · [Community and feedback](https://t.me/HongGuoTVJiaoLiu)
-
-| Release channel | Community |
+| Season search | Series and episode groups |
 |---|---|
-| <img src="screenshots/tg-publish.png" width="220" alt="Hongguo TV Telegram release channel QR code"> | <img src="screenshots/tg-community.png" width="220" alt="Hongguo TV Telegram community QR code"> |
+| ![Season search](screenshots/v2.0.118/search.webp) | ![Series and episode groups](screenshots/v2.0.118/detail.webp) |
+| Playback controls and comments | Playback preferences |
+| ![Playback controls and comments](screenshots/v2.0.118/playback.webp) | ![Playback preferences](screenshots/v2.0.118/settings.webp) |
 
-Select a title in your library and press Menu to choose “Show details.” During playback, open “More” to view the show description.
+[Full gallery](SCREENSHOTS.md) · Android TV 2.0.118, shown in Chinese. A selected series illustrates recommendations. Only some settings are shown. The app includes ads and offers an optional ad-free service.
 
-**Latest changes:** New reservations under My Library for signed-in Hongguo accounts, with released and upcoming shows. Browse by category, page or remote, refresh the list, and return from show details to your selection and position. Upcoming shows display available information and the expected release date. Version 1.0.31 is an optional update. Install over your existing app to retain accounts and records. See the **[complete screenshot gallery](SCREENSHOTS.md)**.
-
-This is an unofficial client for personal research, learning and technical exchange. Third-party works and marks belong to their owners. Use within your legal authorization; see the [disclaimer, in Chinese](DISCLAIMER.md).
-
-![Hongguo TV rankings and separate search entry](screenshots/v0.9.74/discovery.png)
-
-## Free viewing, optional account features
-
-| Feature | What you get |
-|---|---|
-| Free app | No paid app membership or episode-unlock purchase flow. |
-| Optional login | Watch as a guest or sign in to your own Hongguo account by phone number. |
-| Account sync and merging | Save favorites, likes and viewing progress locally, then sync when signed in and online; resolve progress conflicts by viewing time. |
-| Likes and favorites | Available to guests and while offline, with immediate local status; total counts come from the service. |
-| Made for a remote | Large posters, visible focus, directional navigation and transparent playback controls. |
-| Continuous viewing | Next-episode preparation, autoplay, resume, quality, speed and picture settings. |
-| Colorful messages and comments | Multicolor upper-half messages with round avatars by default; choose four text sizes and adjust coverage, transparency, speed and color, and browse more comments with Down. |
-| Three languages | Simplified Chinese, Traditional Chinese and English in Settings → Language. |
-
-## Four main sections
-
-- **For You:** full-screen previews. Up/down changes titles, OK opens the full show, and Back reveals navigation.
-- **Discover:** rankings, live-action/comic filters and search. Search uses two columns of poster-and-text cards with automatic loading at the bottom, showing the metadata and highlights supplied by the search service. Rankings retain pagination; failed requests can be retried.
-- **Library:** Login, Continue watching, Favorites, Likes and Watch later for guests; Login becomes Account after signing in.
-- **Settings:** default quality, speed, picture mode, autoplay, language, phone backup/restore and updates.
-
-Login is optional. Enter verification codes only on your own device. Favorites, likes and viewing progress can be saved offline and synced when signed in and online. Guest records are automatically merged only into the first account used to sign in, and account lists stay separate. Repeated actions sync their final state. Progress follows viewing timestamps; uncertain timestamps preserve the cloud record. QR login is not available.
-
-## New screenshots
-
-These are actual screens from an Android 9 test device at 1920×1080. Colorful messages and player interactions were recaptured with **0.9.75**; other pages use the 0.9.73 / 0.9.74 gallery. See the **[full functional gallery](SCREENSHOTS.md)** for more menus and settings.
-
-| Recommendations | Search |
-|---|---|
-| ![Transparent recommendation navigation](screenshots/v0.9.73/recommendation.png) | ![Actual search results](screenshots/v0.9.74/search-results.png) |
-
-| Playback controls | Comment list |
-|---|---|
-| ![Timeline, episode selection and interaction counts](screenshots/v0.9.75/playback-controls.png) | ![Comments with downward navigation](screenshots/v0.9.75/comments.png) |
-
-| Episode groups | Optional login |
-|---|---|
-| ![Grouped episode selector](screenshots/v0.9.75/episodes.png) | ![Guest phone-number login form](screenshots/v0.9.75/login.png) |
-
-| Full-screen messages | Upper-half messages |
-|---|---|
-| ![Full-screen messages extend into the lower half](screenshots/v0.9.75/danmaku-full.png) | ![Half-screen messages remain above the midpoint](screenshots/v0.9.75/danmaku-half.png) |
-
-Both colorful-message screenshots use the same episode and playback position. Upper-half is the default; full-screen uses the entire playback area. Round avatars use real public profile data, with a default image when unavailable.
-
-![Hongguo TV English settings](screenshots/v0.9.73/settings-en.png)
+This is an unofficial client. Only access content you are authorized to watch. [Disclaimer](DISCLAIMER.md)
 
 ## Remote control guide
 
@@ -140,7 +86,7 @@ Use **Settings → Version and updates** to check, download and install a compat
 
 Updates are checked at each launch and foreground return. Optional updates include Later. A required update cannot be dismissed; an episode already underway may finish before the dialog appears.
 
-Favorites, likes and viewing progress are saved locally and synced when signed in and online. Guest records are automatically merged only into the first account used to sign in; watch-later titles remain local. Offline records do not include video downloads. Use **Settings → Phone backup and restore** to export/import JSON when changing devices. Language choice stays on the device.
+Favorites, likes and viewing progress are saved locally and synced when signed in and online. Guest records are automatically merged only into the first account used to sign in. Offline records do not include video downloads. Use **Settings → Phone backup and restore** to export/import JSON when changing devices. Language choice stays on the device.
 
 ## Troubleshooting and feedback
 

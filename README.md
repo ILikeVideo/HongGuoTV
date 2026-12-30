@@ -1,4 +1,31 @@
-# 红果TV｜免费电视短剧，支持账号同步与彩色弹幕
+# 红果TV · 在电视上看短剧和漫剧
+
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
+
+**Android 8.0 及以上**　[下载正式版](https://github.com/ILikeVideo/HongGuoTV/releases/latest) · [安装教程](INSTALL.md) · [官网介绍](https://hongguotv.curatedlifefinds.com/) · [反馈问题](https://github.com/ILikeVideo/HongGuoTV/issues)
+
+![推荐页 · 宽屏漫剧](screenshots/v2.0.118/recommend.webp)
+
+**从一段推荐找到完整的一季。** 在推荐页用上下键换作品，看中一部按确定进入正剧。想找特定的一季，试试在「找剧」里搜「种仙观」。下图是 Android TV **2.0.118** 的操作示例。
+
+## 用遥控器追一部长剧
+
+- **少打几个字。** 选「找剧 → 搜索 → 扫码搜索」，手机与电视连同一个局域网，用手机浏览器输入关键词。电视会显示结果，换个关键词也不用重新扫码。
+- **先选季，再选集。** 《我有一座种仙观》第一季有 80 集。详情页能切换相关系列，也能直接跳到指定集数。
+- **看清正在播放的画质。** 播放菜单上方显示当前档位，下方选画质上限。自动、4K、2K 等选项以实际片源和设备能力为准。弹幕可以调范围、字号、颜色和速度，也可以关掉。
+- **下次接着看。** 游客可以在本机留进度。登录后，在「我的」里查看历史、收藏、预约和追更。
+
+| 搜索结果 · 同名多季 | 剧集详情 · 分组选集 |
+|---|---|
+| ![搜索结果 · 同名多季](screenshots/v2.0.118/search.webp) | ![剧集详情 · 分组选集](screenshots/v2.0.118/detail.webp) |
+| 正剧 · 弹幕和播放菜单 | 设置 · 默认画质与倍速 |
+| ![正剧 · 弹幕和播放菜单](screenshots/v2.0.118/playback.webp) | ![设置 · 默认画质与倍速](screenshots/v2.0.118/settings.webp) |
+
+[查看全部大图](SCREENSHOTS.md) · 推荐页以指定剧集演示，设置页仅展示部分选项。应用含广告，免广告服务可选。
+
+红果TV 为非官方客户端，请在授权范围内使用。 [免责声明](DISCLAIMER.md)
+
+## 其他设备
 
 <!-- hongguo-platform-navigation:start -->
 | 选择终端 | 描述 | 浏览器／操作系统与安装方式 |
@@ -9,92 +36,7 @@
 | [红果TV](https://github.com/ILikeVideo/HongGuoTV) | 电视及电视盒子，支持 Android TV、三星 Tizen、LG webOS | [Android TV](https://hongguotv.curatedlifefinds.com/#android-tv) · [三星 Tizen](https://hongguotv.curatedlifefinds.com/#samsung) · [LG webOS](https://hongguotv.curatedlifefinds.com/#lg) |
 <!-- hongguo-platform-navigation:end -->
 
-
-
-
-
-
-[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [English](README.en.md)
-
-**[项目介绍 · 功能与界面预览](https://hongguotv.curatedlifefinds.com/)**
-
-**[网页版完整安装教程：电视、盒子、投影仪与各种传输方式](https://hongguotv.curatedlifefinds.com/install/)**
-
-<img src="screenshots/hongguo-logo.png" width="220" height="64" alt="红果TV 标识">
-
-**免费追短剧，大屏看漫剧。可选登录同步，收藏点赞随手操作，彩色弹幕一起看。**
-
-红果TV 是面向 Android 电视、电视盒子的免费短剧客户端，集真人短剧、漫剧、热门排行榜、全库搜索与大屏播放于一体。游客可直接观看、收藏和点赞；记录先保存在本机，手机号登录本人红果账号并联网后自动同步。带圆形头像的彩色弹幕、评论列表、分组选集、倍速与断点续播，让遥控器操作更顺手。
-
-**[免费下载电视版 APK](https://tv-admin.curatedlifefinds.com/download/latest.apk)** · [GitHub Releases 备用下载](https://github.com/ILikeVideo/HongGuoTV/releases/latest) · [反馈问题](https://github.com/ILikeVideo/HongGuoTV/issues)
-
-Android 8.0+ · 当前版本 **1.0.31** · 可选账号同步 · 真人剧 / 漫剧 · 三语界面
-
-**Telegram：** [发布频道 · 版本动态](https://t.me/HongGuoTVPublish) · [交流群 · 使用反馈](https://t.me/HongGuoTVJiaoLiu)
-
-| 发布频道 | 交流群 |
-|---|---|
-| <img src="screenshots/tg-publish.png" width="220" alt="红果TV Telegram 发布频道二维码"> | <img src="screenshots/tg-community.png" width="220" alt="红果TV Telegram 交流群二维码"> |
-
-在片单中选中作品后按菜单键，选择“查看剧集详情”；播放时也可通过“更多”查看作品介绍。
-
-**本次更新：** 新增“我的-预约”，登录红果账号后查看已上线与待上线的预约作品；支持分类、分页、刷新与遥控器浏览，查看剧集详情后保留选择和位置，待上线作品显示已有资料与预计上线时间。1.0.31 为可选更新；覆盖安装保留原有账号和记录。**[查看完整功能截图](SCREENSHOTS.md)**。
-
-**安装导航：** [支持的电视品牌](#支持哪些电视品牌和电视盒子) · [各种电视盒子安装教程](#tv-box-install) · [U 盘安装图解](INSTALL.md#usb-install) · [手机 / 电脑无线安装](WIRELESS-INSTALL.md) · [按电视品牌查看教程](INSTALL.md#brand-guides) · [安装失败排查](INSTALL.md#troubleshooting)
-
-本项目仅供个人研究、学习与技术交流，为非官方客户端；第三方作品和标识归相应权利人所有。请在合法授权范围内使用，完整说明见 [免责声明](DISCLAIMER.md)。
-
-![红果TV 新版排行榜、顶部栏目与搜索入口](screenshots/v0.9.74/discovery.png)
-
-## 观看、同步与互动，都为大屏准备
-
-| 你关心的体验 | 红果TV 的做法 |
-|---|---|
-| 免费使用 | 免费下载，App 不设置付费解锁和会员购买流程。 |
-| 可选登录 | 游客直接观看，也可用手机号登录本人红果账号。 |
-| 账号同步与记录合并 | 收藏、点赞与观看进度先本机保存，登录且联网后自动补传；进度按观看时间处理冲突。 |
-| 点赞与收藏 | 游客和断网时也可操作，按钮立即显示状态；总数量以服务端统计为准。 |
-| 遥控器友好 | 大字海报、清晰焦点，方向键、OK 和返回键完成常用操作。 |
-| 连贯看剧 | 下一集预加载、自动连播、断点续播，可调整清晰度、倍速和画面模式。 |
-| 彩色弹幕与评论 | 默认多彩半屏、圆形头像；支持四档字号、全屏、关闭、透明度、速度和色彩，评论可向下浏览更多。 |
-| 简体、繁体与英语 | 设置 → 语言 / Language 切换，记住本机选择，不改变视频内容。 |
-
-## 四个入口，找剧和继续观看都顺手
-
-- **推荐**：全屏预览，↑ / ↓ 切换作品，OK 看全集；返回唤出透明导航。
-- **找剧**：多个排行榜、真人剧 / 漫剧筛选与全库搜索；搜索采用两列图文条目，底部自动加载，展示接口提供的资料和高亮；榜单保留分页，失败可以重试。
-- **我的**：游客显示登录、接着看、收藏、点赞、稍后看；登录后“登录”变为“账号”，账号资料直接在下方展示。
-- **设置**：默认清晰度、倍速、画面模式、自动连播、语言、手机备份恢复和版本更新。
-
-手机号登录为可选功能，验证码只在本人设备输入。收藏、点赞和接着看支持离线保存，登录且联网后自动同步，也可在“我的 → 账号”立即同步。游客记录只自动并入首次登录的账号，账号之间独立保存。连续操作同步最后状态，观看进度按时间处理；时间不明时保护云端记录。扫码登录尚未开放。
-
-## 新版界面：推荐、搜索、播放与互动
-
-以下为 Android 9 测试设备、1920×1080 的实际画面。彩色弹幕与播放互动图已按 0.9.75 重新采集，其余页面沿用 0.9.73 / 0.9.74 图集。点击图片查看原图，**[完整功能截图集](SCREENSHOTS.md)** 包含其余菜单和设置。
-
-| 透明推荐导航 | 推荐播放控制 |
-|---|---|
-| ![红果TV 透明推荐导航](screenshots/v0.9.73/recommendation.png) | ![红果TV 推荐控制层与互动数量](screenshots/v0.9.73/recommendation-controls.png) |
-
-| 漫剧分类筛选 | 全库搜索真实结果 |
-|---|---|
-| ![红果TV 漫剧题材和画风筛选](screenshots/v0.9.74/filters-comic.png) | ![红果TV 全库搜索结果](screenshots/v0.9.74/search-results.png) |
-
-| 正剧播放控制 | 评论列表向下浏览 |
-|---|---|
-| ![红果TV 正剧进度条及操作按钮](screenshots/v0.9.75/playback-controls.png) | ![红果TV 评论列表侧栏](screenshots/v0.9.75/comments.png) |
-
-| 分组快速选集 | 可选手机号登录 |
-|---|---|
-| ![红果TV 分组选集](screenshots/v0.9.75/episodes.png) | ![红果TV 游客手机号登录页](screenshots/v0.9.75/login.png) |
-
-### 彩色弹幕，默认半屏，也能自由调整
-
-| 全屏：上下区域均可显示 | 半屏：只显示在上半屏 |
-|---|---|
-| ![红果TV 修复后的全屏弹幕](screenshots/v0.9.75/danmaku-full.png) | ![红果TV 半屏弹幕范围](screenshots/v0.9.75/danmaku-half.png) |
-
-两张彩色弹幕图来自同一集、同一播放位置。默认半屏只在上半部显示，全屏可使用完整区域；弹幕左侧显示圆形用户头像，无法取得时使用默认图。更多显示选项见 **[弹幕设置截图](SCREENSHOTS.md#danmaku)**。
+[三星与 LG 安装说明](PLATFORMS.md) · [无线安装](WIRELESS-INSTALL.md) · [红果全家桶频道](https://t.me/HongGuoTVPublish) · [交流群](https://t.me/HongGuoTVJiaoLiu)
 
 ## 遥控器怎么操作
 
@@ -259,13 +201,13 @@ Roku、Vega OS 等非 Android 设备不能直接装本 APK。安装失败先看 
 3. 使用支持 APK 的文件工具打开安装包，在系统安装器确认安装；首次安装按提示允许**当前文件工具**安装未知来源应用。
 4. 打开红果 TV，无需登录或购买会员，进入推荐或找剧即可开始观看。
 
-文件名示例：`hongguotv-1.0.31-release.apk`。下载 Release 的 APK 附件，不下载 `Source code (zip)` 或 `Source code (tar.gz)`；APK 不需要解压。首次下载直接安装，安装后可在 **设置 → 版本与更新** 获取后续同包名正式版。
+文件名示例：`hongguotv-2.0.118-release.apk`。下载 Release 的 APK 附件，不下载 `Source code (zip)` 或 `Source code (tar.gz)`；APK 不需要解压。首次下载直接安装，安装后可在 **设置 → 版本与更新** 获取后续同包名正式版。
 
 ## 常见问题
 
 ### 红果 TV 真的免费吗？需要登录或会员吗？
 
-App 免费提供，不设置会员购买和付费解锁流程。游客可以直接观看；手机号登录为可选功能，用于同步本人账号片单。作品是否可播放取决于内容源的实际状态。
+App 可免费下载，部分页面有广告，可按需选择免广告服务。游客可以直接观看；手机号登录为可选功能，用于同步本人账号片单。作品是否可播放取决于内容源的实际状态。
 
 ### 支持短剧、漫剧和全库搜索吗？
 
@@ -277,7 +219,7 @@ App 免费提供，不设置会员购买和付费解锁流程。游客可以直�
 
 ### 收藏和观看进度如何保存？
 
-正式包名为 `com.hongguo.tv`。片单与观看进度先保存在本机，登录且联网后自动同步；游客记录只自动并入首次登录的账号，稍后看继续保存在本机。离线保存不包含视频下载。同包名、同正式签名的版本可覆盖升级并保留记录；换设备前可在 **设置 → 手机备份与恢复** 导出 JSON。
+正式包名为 `com.hongguo.tv`。片单与观看进度先保存在本机，登录且联网后自动同步；游客记录只自动并入首次登录的账号。离线保存不包含视频下载。同包名、同正式签名的版本可覆盖升级并保留记录；换设备前可在 **设置 → 手机备份与恢复** 导出 JSON。
 
 ### 如何反馈使用问题？
 
